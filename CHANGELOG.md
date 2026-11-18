@@ -107,3 +107,22 @@ and no change is better than an invented one. One page per day, small diffs.
   the horizon moved from "to 2030" to 2015–2026. The WEF claim remains but is now labelled an
   expectation. New sources: `dominski-labour-2026`, `clevelandfed-jobfinding`. Cross-posted to the
   blog as `ai-2026-11-no-hire-no-fire-clerical`.
+
+- **2026-11-18** — `bookkeeping-clerk`: the thinnest page on the site carried no metrics and three
+  claims, all of them expectations or exposure scores. It now rests on measured vacancy traffic.
+  Coface and the Observatory of Threatened and Emerging Jobs published AI-LERT on 17 November 2026,
+  built from France Travail registered vacancies, first quarter 2021 to third quarter 2026, comparing
+  more- and less-exposed occupations inside the same sector against their pre-ChatGPT levels: ten
+  points more AI exposure is associated with vacancy growth 12.4% lower in France, 10.8% in Germany
+  and 10.2% in Sweden, and no significant relationship existed before ChatGPT. Accountancy and
+  management, sales, HR, IT, law, R&D and consultancy are 20 to 30% below the vacancy level of the
+  sectors that employ them, annualising to more than 100,000 missing vacancies in France over 2026,
+  while manual trades, healthcare, security and cleaning show no comparable decline. The experience
+  split is the new part: 14% for roles needing under a year, 19.4% for one to two, 14.1% for two to
+  four and 16% beyond four, differences not statistically significant — the entry rung is not the
+  worst-hit rung. The page also gains the occupation-level CPS anchor it was missing: bookkeeping
+  clerks contribute 5 to 8% of the under-30 loss in the most AI-exposed quartile, behind customer
+  service representatives at 35%. Four metrics replaced none, claims went from three to eight, two
+  threats were written and the horizon moved from "to 2030" to 2021–2026. The WEF and ILO claims stay,
+  labelled as expectation and exposure. New sources: `coface-ailert`, `lefigaro-ailert`.
+  Cross-posted to the blog as `ai-2026-11-vacancy-gap-every-level`.

@@ -3,7 +3,7 @@
   "short": "Bookkeeping clerks",
   "verdict": "at-risk",
   "category": "cognitive",
-  "oneLiner": "Rule-based verification of numbers, at high volume, in a digitised system.",
+  "oneLiner": "Rule-based coding and reconciliation of numbers, in the occupational family where European vacancies have fallen furthest.",
   "tests": {
     "body": 0,
     "accountability": 1,
@@ -11,26 +11,78 @@
     "bundle": 1
   },
   "why": [
-    "Reconciliation is pattern matching against rules the machine already holds",
-    "High volume and routine, so savings per hour are large"
+    "The ledger is already a database, so the work arrives in the machine's native format",
+    "Filing and compliance keep a signature on the accounts, and a person still signs"
   ],
-  "threats": [],
-  "metrics": [],
+  "threats": [
+    "Coding, matching and reconciliation are pattern work against rules the software already holds",
+    "Accountancy and management are among the occupational groups 20 to 30% below the vacancy level of the sectors that employ them"
+  ],
+  "metrics": [
+    {
+      "label": "Differential growth in job vacancies for 10 points more AI exposure, France, Q3 2026, against late 2022",
+      "display": "−12.4%",
+      "value": -12.4,
+      "unit": "percent",
+      "source": "coface-ailert"
+    },
+    {
+      "label": "Same measure, Germany, Q3 2026",
+      "display": "−10.8%",
+      "value": -10.8,
+      "unit": "percent",
+      "source": "coface-ailert"
+    },
+    {
+      "label": "Same measure, Sweden, Q3 2026",
+      "display": "−10.2%",
+      "value": -10.2,
+      "unit": "percent",
+      "source": "coface-ailert"
+    },
+    {
+      "label": "Job vacancies missing in France over 2026 in sales, accountancy, HR, IT, law, R&D and consultancy, annualised",
+      "display": "100,000",
+      "value": 100000,
+      "unit": "count",
+      "source": "coface-ailert"
+    }
+  ],
   "claims": [
     {
-      "text": "Employers expect a sharp fall in accounting and auditing clerk roles to 2030, alongside cashiers, ticket clerks and administrative assistants.",
+      "text": "Employers expect a sharp fall in accounting and auditing clerk roles to 2030, alongside cashiers, ticket clerks and administrative assistants. This is an expectation, not an observed count.",
       "source": "wef-fastest"
     },
     {
-      "text": "Accounting and bookkeeping clerks sit in the ILO's highest generative-AI exposure gradient.",
+      "text": "Accounting and bookkeeping clerks sit in the ILO's highest generative-AI exposure gradient, and strongly digitised occupations have increased in exposure as models gained multimodal and agentic capability.",
       "source": "ilo-index"
     },
     {
-      "text": "The ILO finds strongly digitised occupations have increased in exposure as models gained multimodal and agentic capability.",
-      "source": "ilo-index"
+      "text": "In France in the third quarter of 2026, ten percentage points more AI exposure was associated with growth in job vacancies 12.4% lower than in less exposed occupations within the same sector, measured against their pre-ChatGPT levels. No significant relationship existed before ChatGPT was released.",
+      "source": "coface-ailert"
+    },
+    {
+      "text": "The same measure gives 10.8% in Germany and 10.2% in Sweden, with administration, accountancy, IT and sales among the most affected groups in all three countries.",
+      "source": "coface-ailert"
+    },
+    {
+      "text": "Accountancy and management, sales, human resources, IT, law, R&D and consultancy are 20 to 30% below the vacancy level of the sectors that employ them, which annualises to more than 100,000 vacancies missing across France in 2026.",
+      "source": "coface-ailert"
+    },
+    {
+      "text": "The vacancy shortfall is not confined to entry-level roles: it runs at 14% for roles needing less than a year of experience, 19.4% for one to two years, 14.1% for two to four years and 16% beyond four years, though the differences between those bands are not statistically significant.",
+      "source": "coface-ailert"
+    },
+    {
+      "text": "Coface and the OEM describe the timing, persistence and spread of the vacancy gap as suggestive that AI is already shaping recruitment, while stating that the method cannot isolate AI's contribution.",
+      "source": "lefigaro-ailert"
+    },
+    {
+      "text": "Bookkeeping clerks are among the occupations contributing 5 to 8% of the under-30 employment loss in the most AI-exposed quartile, behind customer service representatives at 35%, in Current Population Survey data to June 2026.",
+      "source": "dominski-labour-2026"
     }
   ],
   "series": [],
-  "horizon": "to 2030",
+  "horizon": "2021–2026",
   "order": 21
 }

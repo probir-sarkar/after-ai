@@ -452,6 +452,26 @@ export const sources = [
     url: 'https://www.clevelandfed.org/publications/economic-commentary/2026/ec-202626-job-finding-and-unemployment-in-the-age-of-ai',
     note: 'Cline and Kaymak, published 9 November 2026. CPS panels linked month to month, January 2015 to December 2019 as the pre-AI baseline against January 2024 to April 2026. Unemployment about 1 point higher in the most AI-exposed occupations, driven by a 6 point larger fall in job-finding rather than by separations. Exposure is task overlap with what models can do — potential, not observed adoption.',
   },
+  {
+    id: 'coface-ailert',
+    short: 'Coface AI-LERT 2026',
+    title: 'AI and employment: four years after the launch of ChatGPT, job vacancies in the most affected sectors are falling',
+    publisher: 'Coface and the Observatory of Threatened and Emerging Jobs (OEM)',
+    year: 2026,
+    kind: 'study',
+    url: 'https://www.coface.com/news-economy-and-insights/ai-and-employment-four-years-after-the-launch-of-chatgpt-job-vacancies-in-the-most-affected-sectors-are-falling',
+    note: 'Published 17 November 2026. AI-LERT compares vacancy trends by occupational AI exposure within sectors, using France Travail registered vacancies from the first quarter of 2021 to the third quarter of 2026, relative to pre-ChatGPT levels. Ten points more exposure is associated with vacancy growth 12.4% lower in France, 10.8% in Germany and 10.2% in Sweden. Measures the flow of postings, not headcount, and the authors state the method cannot isolate AI from other forces.',
+  },
+  {
+    id: 'lefigaro-ailert',
+    short: 'Le Figaro Nov 2026',
+    title: 'IA : dans les métiers les plus exposés, une importante baisse des offres d’emploi',
+    publisher: 'Le Figaro',
+    year: 2026,
+    kind: 'press',
+    url: 'https://www.lefigaro.fr/secteur/high-tech/ia-dans-les-metiers-les-plus-exposes-une-importante-baisse-des-offres-d-emploi-20261117',
+    note: 'Independent French reporting of the Coface and OEM study on 17 November 2026, carrying the authors\' framing that the result is lower growth in postings against the pre-ChatGPT trend rather than a 12.4% fall in postings, and the roughly 25,000 adverts missing from France Travail in the quarter.',
+  },
 ] as const satisfies readonly Source[];
 
 export type SourceId = (typeof sources)[number]['id'];
