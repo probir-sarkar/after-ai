@@ -126,3 +126,23 @@ and no change is better than an invented one. One page per day, small diffs.
   threats were written and the horizon moved from "to 2030" to 2021–2026. The WEF and ILO claims stay,
   labelled as expectation and exposure. New sources: `coface-ailert`, `lefigaro-ailert`.
   Cross-posted to the blog as `ai-2026-11-vacancy-gap-every-level`.
+
+- **2026-11-21** — `data-entry-clerk`: the "employers kept the work and stopped training people"
+  argument now has employer-side evidence, not just German employment totals. The OECD's second round
+  of AI-WIPS employer and worker surveys — 8,000 firms and 21,000 workers in 13 countries, fieldwork
+  to August 2026, presented by the OECD's Mark Pearson on 16 November — finds one in ten firms that had
+  adopted AI cut headcount over the previous year, and only one in ten of those said AI played a major
+  role: roughly one adopting firm in a hundred. BSI's poll of 1,287 business leaders in nine markets,
+  published 17 November, has 54% saying AI is helping to reduce headcount and 49% saying it has already
+  reduced entry-level opportunities — the same year counted as a claim rather than a count. The OECD's
+  capability measure, which scores the gap between what AI can do and what the job requires, also names
+  typists, data entry workers and clerks handling billing, posting and timekeeping as occupations AI has
+  already reached. Metrics stay at four: the IAB −3.8% second estimate and the 5× task-share ratio moved
+  out of the stat row into the prose, because a six-card row against the grid's four columns left two
+  cards alone on a second line; the 10% and 49% survey cards took their place. Claims stay at seven —
+  three added for the new sources, three dropped (the WEF forecast, the Microsoft applicability line,
+  both still cited on admin-assistant and bookkeeping-clerk, and the OECD capability score, which is
+  cited in the prose). One threat added: employers describing AI as a reason not to hire rather than a
+  reason to dismiss. No year-on-year BSI change is used, because the press release gives 41% and the
+  report 50% for the same prior-year figure. New sources: `oecd-aiwips-2026`, `bsi-human-by-design`.
+  No blog cross-post: the vacancy-gap and no-hire pieces of 14 and 18 November already own this axis.

@@ -15,7 +15,8 @@
     "The task is the whole job, so nothing has to be redesigned to remove it",
     "Every step is already codified in a system the machine can reach",
     "German exposure scoring puts data entry and text processing first of 140 occupations",
-    "Full-time employment of 20- to 24-year-olds in the most exposed occupations fell 14% while the occupations themselves grew"
+    "Full-time employment of 20- to 24-year-olds in the most exposed occupations fell 14% while the occupations themselves grew",
+    "Employers describe AI as a reason not to hire rather than a reason to dismiss: 49% of leaders in a nine-market poll say it has already reduced entry-level openings"
   ],
   "metrics": [
     {
@@ -33,32 +34,24 @@
       "source": "ifo-fruehindikator"
     },
     {
-      "label": "Full-time employment, ages 20–29, highly exposed occupations, 2025 vs 2022",
-      "display": "−3.8%",
-      "value": -3.8,
+      "label": "AI-adopting firms that cut headcount in the past year",
+      "display": "10%",
+      "value": 10,
       "unit": "percent",
-      "source": "iab-forum"
+      "source": "oecd-aiwips-2026"
     },
     {
-      "label": "AI-exposed task share, most exposed vs least exposed occupations",
-      "display": "5×",
-      "value": 5,
-      "unit": "index",
-      "source": "reuters-ifo"
+      "label": "Leaders who say AI has already reduced entry-level openings",
+      "display": "49%",
+      "value": 49,
+      "unit": "percent",
+      "source": "bsi-human-by-design"
     }
   ],
   "claims": [
     {
-      "text": "Data entry clerks appear on the World Economic Forum's list of fastest-declining job roles to 2030, and employers expect the fall to continue.",
-      "source": "wef-fastest"
-    },
-    {
       "text": "The ILO's highest exposure gradient is dominated by clerical roles: data entry clerks, typists, accounting and bookkeeping clerks and general office clerks.",
       "source": "ilo-index"
-    },
-    {
-      "text": "In Microsoft's analysis of real AI usage, the most common and most successful AI-assisted activities are information work — creating, processing and communicating information.",
-      "source": "ms-applicability"
     },
     {
       "text": "ifo's new indicator ranks data entry and text processing as the most AI-exposed of 140 German occupations, ahead of software development, accounting offices, database and network specialists, and journalists; the share of AI-exposed tasks in the most affected occupations is about five times that in the least affected.",
@@ -71,6 +64,14 @@
     {
       "text": "IAB's separate study of about 22.3 million German full-time employees finds full-time employment of 20- to 29-year-olds in highly exposed occupations 3.8% below its 2022 level, against 2.6% in less exposed ones — a 1.2 percentage point gap that is not statistically significant for the age group overall and is smaller than the effect of the downturn.",
       "source": "iab-fruehindikator"
+    },
+    {
+      "text": "In the OECD's second survey of employers through its AI-in-work programme — 8,000 firms and 21,000 workers in 13 countries, fieldwork to August 2026 — one in ten firms that had adopted AI had cut headcount over the previous year, and of those only one in ten said AI played a major role; most said it played no role or a minor one.",
+      "source": "oecd-aiwips-2026"
+    },
+    {
+      "text": "In BSI's poll of 1,287 business leaders across nine markets, 54% said AI is helping to reduce headcount and 49% said it has already reduced entry-level opportunities.",
+      "source": "bsi-human-by-design"
     },
     {
       "text": "Both teams measure the share of an occupation's tasks an AI system could do, not whether employers have adopted it, and neither attributes the age pattern to AI alone; ifo names demographic change, longer training periods and harder onboarding under remote work as untested alternatives.",

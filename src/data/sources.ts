@@ -472,6 +472,26 @@ export const sources = [
     url: 'https://www.lefigaro.fr/secteur/high-tech/ia-dans-les-metiers-les-plus-exposes-une-importante-baisse-des-offres-d-emploi-20261117',
     note: 'Independent French reporting of the Coface and OEM study on 17 November 2026, carrying the authors\' framing that the result is lower growth in postings against the pre-ChatGPT trend rather than a 12.4% fall in postings, and the roughly 25,000 adverts missing from France Travail in the quarter.',
   },
+  {
+    id: 'oecd-aiwips-2026',
+    short: 'OECD Nov 2026',
+    title: 'The AI economy will require new skills, not fewer workers',
+    publisher: 'OECD (Mark Pearson, writing for LSE EUROPP)',
+    year: 2026,
+    kind: 'survey',
+    url: 'https://blogs.lse.ac.uk/europpblog/2026/11/16/ai-economy-new-skills-not-fewer-workers/',
+    note: 'Second round of the OECD AI-WIPS employer and worker surveys: 8,000 firms and 21,000 workers in 13 countries, fieldwork to August 2026. Preliminary results presented by the OECD\'s Mark Pearson on 16 November 2026. Firms report their own headcount changes; the capability measure scores the gap between what AI can do and what a job requires, not whether employers have adopted it.',
+  },
+  {
+    id: 'bsi-human-by-design',
+    short: 'BSI Nov 2026',
+    title: 'Human by Design: Thriving in the AI Workforce',
+    publisher: 'British Standards Institution, with Alma Economics',
+    year: 2026,
+    kind: 'survey',
+    url: 'https://www.bsigroup.com/en-GB/insights-and-media/media-centre/press-releases/2026/november/job-poclaypse-deepens-as-businesses-rely-on-ai-over-human-talent/',
+    note: 'Opinion polling of 1,287 business leaders in nine markets and seven sectors, published 17 November 2026. Leaders characterise what AI is doing to their headcount rather than reporting counts, and BSI, which sells AI governance advice, frames the report as a warning. The 2025 comparison figures differ between the press release (41%) and the report (50%), so no year-on-year change is used here.',
+  },
 ] as const satisfies readonly Source[];
 
 export type SourceId = (typeof sources)[number]['id'];
