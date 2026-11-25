@@ -146,3 +146,28 @@ and no change is better than an invented one. One page per day, small diffs.
   reason to dismiss. No year-on-year BSI change is used, because the press release gives 41% and the
   report 50% for the same prior-year figure. New sources: `oecd-aiwips-2026`, `bsi-human-by-design`.
   No blog cross-post: the vacancy-gap and no-hire pieces of 14 and 18 November already own this axis.
+
+- **2026-11-25** — `software-developer`: the page said the Canadian flow data "cannot attribute the coding
+  decline to AI", and that gap is now closed by the first causal firm-level test. Raymond and Dillon
+  (MIT, Microsoft Research), working paper dated 6 November and posted 23 November 2026, link GitHub's
+  Copilot adoption and contract-review records to Revelio Labs employment data for 5,414 multinational
+  firms — 45 million workers, about 38% of the US programming workforce — monthly from January 2021 to
+  June 2025, and use contract reviews scheduled before Copilot existed as the instrument. One year after
+  a review, monthly technical hiring is 7.6% lower at firms whose review had passed than at firms still
+  waiting; the scaled estimate is 29% lower quarterly hiring among firms the reviews induced to adopt
+  early. No change in separations, overall technical headcount or vacancy duration, and technical
+  postings fall while posting durations hold — the adjustment is on the door, not the desk. The decline
+  sits where coding intensity and junior status meet: a one-standard-deviation rise in coding intensity
+  is 6.8% lower quarterly junior hiring, junior software engineering hiring falls about 40% against no
+  detectable decline for experienced software engineers or systems and infrastructure, and the share of
+  junior technical hires entering code-heavy roles falls from 72% to 52%. New section "The first causal
+  test" carries it; the closing paragraph of "The part that argues against the tidy version" now says
+  what each design can and cannot settle. Metrics: the two Statistics Canada cards move into the prose
+  and two Copilot cards replace them alongside the Indeed posting pair (−7.6%, −29%, 4.5%, 69.3%). One
+  threat dropped (the 4.5% entry-level posting share, now a metric card), one added for the
+  hire-nobody-fire-nobody adjustment. Claims 4 → 7; horizon 2022–2026 → 2021–2026. One caveat only, on
+  the scaled estimate: its 95% interval runs from about a 61% fall to a slight rise, so the 7.6% is the
+  statistically clear number. New sources: `raymond-dillon-copilot-2026`, `seekingsapiens-copilot-2026`.
+
+- **2026-11-25** — Blog cross-post: `ai-2026-11-copilot-junior-hiring-40`. Same study, general reader:
+  what a coding assistant did to the door rather than to the desks.

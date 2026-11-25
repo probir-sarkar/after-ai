@@ -492,6 +492,26 @@ export const sources = [
     url: 'https://www.bsigroup.com/en-GB/insights-and-media/media-centre/press-releases/2026/november/job-poclaypse-deepens-as-businesses-rely-on-ai-over-human-talent/',
     note: 'Opinion polling of 1,287 business leaders in nine markets and seven sectors, published 17 November 2026. Leaders characterise what AI is doing to their headcount rather than reporting counts, and BSI, which sells AI governance advice, frames the report as a warning. The 2025 comparison figures differ between the press release (41%) and the report (50%), so no year-on-year change is used here.',
   },
+  {
+    id: 'raymond-dillon-copilot-2026',
+    short: 'Raymond and Dillon 2026',
+    title: 'AI-Assisted Programming and Labor Demand',
+    publisher: 'MIT and Microsoft Research (arXiv 2611.31083)',
+    year: 2026,
+    kind: 'study',
+    url: 'https://arxiv.org/abs/2611.31083',
+    note: 'Lindsey Raymond and Eleanor Dillon, working paper dated 6 November 2026 and posted to arXiv on 23 November. Links GitHub records on Copilot adoption and contract reviews to Revelio Labs employment data for 5,414 multinational firms employing 45 million people, about 38% of the US programming workforce, monthly from January 2021 to June 2025. Identification comes from enterprise contract reviews scheduled before Copilot existed. The 29% quarterly figure is a scaled estimate for firms the reviews induced to adopt early, not for every customer, and its interval includes no effect; the 7.6% reduced form is the precise estimate. Microsoft owns GitHub.',
+  },
+  {
+    id: 'seekingsapiens-copilot-2026',
+    short: 'SeekingSapiens Nov 2026',
+    title: 'Preprint: Copilot slowed tech hiring at some firms',
+    publisher: 'SeekingSapiens',
+    year: 2026,
+    kind: 'press',
+    url: 'https://seekingsapiens.com/posts/github-copilot-slowed-tech-hiring-at-some-firms-preprint-estimates/',
+    note: 'Independent critical reading of the Raymond and Dillon preprint, published 24 November 2026. Reports that the 29% scaled estimate has a 95% interval running from about a 61% fall to about a 9% rise, that the plain review effect is the statistically clear number, that Microsoft owns GitHub and the adoption data came from its records, and that the panel ends before Cursor and Claude Code reached enterprise customers.',
+  },
 ] as const satisfies readonly Source[];
 
 export type SourceId = (typeof sources)[number]['id'];

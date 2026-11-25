@@ -17,24 +17,24 @@
   ],
   "threats": [
     "PwC classifies software developers as democratised — AI takes the expert tasks and leaves work requiring less expertise",
-    "Only 4.5% of US software development postings were entry-level in the first quarter of 2026, against 46% across the whole labour market",
     "New hires into coding jobs fell from 2.5% to 1.9% while separations rose, and the fall began before ChatGPT shipped",
+    "Firms that brought Copilot in early hired 29% fewer technical workers a quarter and cut nobody, so the adjustment lands on the door rather than the desk",
     "The task-level exposure keeps rising as models get agentic"
   ],
   "metrics": [
     {
-      "label": "New hires as a share of coding jobs, ages 15–29",
-      "display": "1.9%",
-      "value": 1.9,
+      "label": "Fall in monthly technical hiring one year after the contract review that brought Copilot in",
+      "display": "−7.6%",
+      "value": -7.6,
       "unit": "percent",
-      "source": "statcan-hiring-2026"
+      "source": "raymond-dillon-copilot-2026"
     },
     {
-      "label": "New hires in jobs AI barely touches, ages 15–29",
-      "display": "3.3%",
-      "value": 3.3,
+      "label": "Fall in quarterly technical hiring at firms the contract reviews pushed into early adoption",
+      "display": "−29%",
+      "value": -29.0,
       "unit": "percent",
-      "source": "statcan-hiring-2026"
+      "source": "raymond-dillon-copilot-2026"
     },
     {
       "label": "Entry-level share of US software postings",
@@ -67,10 +67,22 @@
     {
       "text": "In the first quarter of 2026, 4.5% of US software development postings were entry-level and 69.3% were senior, against 46% entry-level and about 14% senior across the whole US labour market.",
       "source": "indeed-seniority"
+    },
+    {
+      "text": "Raymond and Dillon linked GitHub's Copilot adoption records to employment data for 5,414 multinational firms, about 38% of the US programming workforce, from January 2021 to June 2025, and used contract reviews scheduled before Copilot existed to time adoption. One year after the review, monthly technical hiring was 7.6% lower at firms whose reviews had happened than at firms still waiting, and the scaled estimate is a 29% fall in quarterly technical hiring among firms the reviews induced to adopt early.",
+      "source": "raymond-dillon-copilot-2026"
+    },
+    {
+      "text": "The same study finds no change in separations, overall technical headcount or vacancy duration, so the fall in hiring did not show up as dismissals. The decline sat where coding intensity and junior status meet: a one-standard-deviation rise in coding intensity meant 6.8% lower quarterly hiring of junior workers and no comparable gradient among experienced ones, with quarterly hiring of junior software engineers down about 40% against no detectable decline for experienced software engineers or systems and infrastructure engineers.",
+      "source": "raymond-dillon-copilot-2026"
+    },
+    {
+      "text": "The 29% is a scaled estimate for one group of firms rather than a market-wide effect, and its 95% interval runs from about a 61% fall to about a 9% rise, so it cannot rule out no effect; the 7.6% review effect is the statistically clear number. Microsoft owns GitHub, the adoption data come from GitHub's records, and the panel ends in June 2025, before Cursor and Claude Code reached enterprise customers.",
+      "source": "seekingsapiens-copilot-2026"
     }
   ],
   "series": [],
-  "horizon": "2022–2026",
+  "horizon": "2021–2026",
   "order": 24,
   "featured": true
 }
