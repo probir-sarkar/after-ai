@@ -171,3 +171,20 @@ and no change is better than an invented one. One page per day, small diffs.
 
 - **2026-11-25** — Blog cross-post: `ai-2026-11-copilot-junior-hiring-40`. Same study, general reader:
   what a coding assistant did to the door rather than to the desks.
+
+- **2026-11-28** — `interpreter-translator`: the page had two applicability rankings and a two-paragraph
+  note; it now has a dated primary source and a full pass. On 23 November 2026 the Madurai Bench of the
+  Madras High Court (Justices G.R. Swaminathan and P. Vadamalai, `P. Rajasekaran v. Deputy Director`)
+  dismissed appeals over 26 attached properties, rejected the objection that Tamil documents were never
+  translated as "low-hanging fruit", presumed the adjudicating authority understood the Tamil record, and
+  observed that translation "can be done in no time". The same order supplies the counter-argument from
+  the bench's own experience — an AI rendering of "mad dog" as the Tamil for "middleman dog" — and names
+  three literary translators who "can never go out of business", since AI "can fulfill the immediate needs
+  of a bureaucrat" but "can never satisfy the aesthetic needs of a discerning reader". The prose is rebuilt
+  around that boundary (information versus accountability in a translated document; written work checkable,
+  live interpreting not), the one caveat stays that applicability is overlap not headcount, and the
+  bank-teller counter-example is kept. Claims 2 → 4, threats 0 → 2, horizon 2024–2025 → 2024–2026,
+  one-liner now states the finding rather than the ranking. Metrics stay empty — no verified employment
+  count for this occupation was found in the window, and a descriptive card would be filler. New sources:
+  `madras-hc-translation-2026`, `indianexpress-madras-translation` (judgment plus independent report, and
+  the Bar & Bench case report in the source note).

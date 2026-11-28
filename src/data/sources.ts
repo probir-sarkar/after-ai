@@ -512,6 +512,26 @@ export const sources = [
     url: 'https://seekingsapiens.com/posts/github-copilot-slowed-tech-hiring-at-some-firms-preprint-estimates/',
     note: 'Independent critical reading of the Raymond and Dillon preprint, published 24 November 2026. Reports that the 29% scaled estimate has a 95% interval running from about a 61% fall to about a 9% rise, that the plain review effect is the statistically clear number, that Microsoft owns GitHub and the adoption data came from its records, and that the panel ends before Cursor and Claude Code reached enterprise customers.',
   },
+  {
+    id: 'madras-hc-translation-2026',
+    short: 'Madras HC 2026',
+    title: 'P. Rajasekaran v. Deputy Director, Directorate of Enforcement — W.A.(MD) Nos. 230, 283, 288 to 293 of 2019',
+    publisher: 'Madras High Court, Madurai Bench',
+    year: 2026,
+    kind: 'report',
+    url: 'https://indiankanoon.org/doc/151971663/',
+    note: 'Division bench of Justices G.R. Swaminathan and P. Vadamalai, reserved 17 July 2026 and pronounced 23 November 2026. Rejects the objection that Tamil documents were not translated, calls it "low-hanging fruit", presumes the adjudicating authority understood the Tamil record, and observes that AI can meet "the immediate needs of a bureaucrat" but not "the aesthetic needs of a discerning reader". Full text on Indian Kanoon; case report at Bar & Bench.',
+  },
+  {
+    id: 'indianexpress-madras-translation',
+    short: 'Indian Express 2026',
+    title: "'Gone are the days': Madras High Court lauds AI use for translation of judicial documents",
+    publisher: 'The Indian Express',
+    year: 2026,
+    kind: 'press',
+    url: 'https://indianexpress.com/article/legal-news/gone-are-the-days-madras-high-court-lauds-ai-use-for-translation-of-judicial-documents-10978210/',
+    note: 'Report of 26 November 2026 on the 23 November judgment, quoting the passage on translation, the court\'s own example of an AI mistranslation of "mad dog" into Tamil, and its line that literary translators named in the order "can never go out of business".',
+  },
 ] as const satisfies readonly Source[];
 
 export type SourceId = (typeof sources)[number]['id'];

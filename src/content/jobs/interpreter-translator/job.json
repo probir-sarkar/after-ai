@@ -3,7 +3,7 @@
   "short": "Interpreters & translators",
   "verdict": "at-risk",
   "category": "cognitive",
-  "oneLiner": "Ranked the single most AI-affected occupation in Microsoft's usage data.",
+  "oneLiner": "A court has accepted machine translation as adequate for legal documents, and drawn the line at literature.",
   "tests": {
     "body": 1,
     "accountability": 1,
@@ -11,10 +11,14 @@
     "bundle": 1
   },
   "why": [
-    "Long-form text translation is a solved problem for current models",
-    "The work product is text, and text is what the machine produces"
+    "Written translation is document processing: the buyer wants the content, not the translator's judgement",
+    "The work product is text, and text is what the machine produces",
+    "Interpreting keeps a person in the room, answerable in real time for what was actually said"
   ],
-  "threats": [],
+  "threats": [
+    "A court has treated a certified rendering as optional for reading a legal record",
+    "The literary end the judgment protected is the smallest paid segment of the trade"
+  ],
   "metrics": [],
   "claims": [
     {
@@ -24,9 +28,17 @@
     {
       "text": "The ILO finds translations among the occupations that increased in exposure as model capability widened.",
       "source": "ilo-index"
+    },
+    {
+      "text": "In November 2026 the Madurai Bench of the Madras High Court rejected an objection that Tamil documents had not been translated, called the point low-hanging fruit, and presumed the adjudicating authority had understood the Tamil record.",
+      "source": "madras-hc-translation-2026"
+    },
+    {
+      "text": "The same judgment holds that AI can fulfill the immediate needs of a bureaucrat but can never satisfy the aesthetic needs of a discerning reader, and names three literary translators who can never go out of business.",
+      "source": "indianexpress-madras-translation"
     }
   ],
   "series": [],
-  "horizon": "2024–2025",
+  "horizon": "2024–2026",
   "order": 23
 }
