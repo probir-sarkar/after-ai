@@ -188,3 +188,24 @@ and no change is better than an invented one. One page per day, small diffs.
   count for this occupation was found in the window, and a descriptive card would be filler. New sources:
   `madras-hc-translation-2026`, `indianexpress-madras-translation` (judgment plus independent report, and
   the Bar & Bench case report in the source note).
+
+- **2026-12-02** — `admin-assistant`: the page rested entirely on person-level survey data, where
+  total employment in the most-exposed occupations did not move and the change looked like a
+  reshuffle of who holds the jobs. Payroll counts of the occupations themselves say the count fell:
+  the Burning Glass Institute's *Fewer Rungs, New Bridges* (24 November 2026, for RAISE US, built on
+  BLS Occupational Employment and Wage Statistics) puts the fall in office and administrative support
+  employment at 780,000 between 2023 and 2025, while management, business and financial occupations
+  grew by more than a million and the middle pay third shrank about 1.2% a year after growing about 1%
+  before the pandemic. New section "The count fell as well" reconciles the two measurements rather
+  than letting one stand in for the other, and carries the report's sharpest distinction — among the
+  third of occupations most exposed, jobs AI assists gained 1.4 million positions against 820,000 lost
+  where AI can do the work, with customer service representatives and software developers equally
+  exposed and moving opposite ways. The entry-rung posting data follows (share asking for three years
+  or less −0.2% overall, +3.7% at the 50 largest posters, 3–8% below its 2021–26 average in the
+  industries using AI most widely; information 27.3% → 26.1%). The old CPS metric (−8% per standard
+  deviation) moves into the prose it already sat in and the 780,000 count takes its card; claims 7 → 10,
+  threats 2 → 3, one-liner now names the count. One caveat paragraph, rewritten to cover all three
+  datasets: the two survey studies share a monthly survey, and the payroll counts are net changes in
+  which the authors count AI as one likely factor among several. New sources: `bgi-fewer-rungs-2026`,
+  `npr-fewer-rungs-2026` (report plus Sigelman interview, which carries the 1.5 million white-collar
+  shortfall and describes the mechanism as hiring that is not happening rather than layoffs).

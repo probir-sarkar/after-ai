@@ -532,6 +532,26 @@ export const sources = [
     url: 'https://indianexpress.com/article/legal-news/gone-are-the-days-madras-high-court-lauds-ai-use-for-translation-of-judicial-documents-10978210/',
     note: 'Report of 26 November 2026 on the 23 November judgment, quoting the passage on translation, the court\'s own example of an AI mistranslation of "mad dog" into Tamil, and its line that literary translators named in the order "can never go out of business".',
   },
+  {
+    id: 'bgi-fewer-rungs-2026',
+    short: 'Burning Glass 2026',
+    title: 'Fewer Rungs, New Bridges: how AI is narrowing the first rung of office careers',
+    publisher: 'The Burning Glass Institute, for RAISE US',
+    year: 2026,
+    kind: 'report',
+    url: 'https://www.burningglassinstitute.org/research/fewer-rungs-new-bridges',
+    note: 'Published 24 November 2026. Combines BLS Occupational Employment and Wage Statistics, US online job postings from January 2021 to June 2026, the career histories of millions of workers, and Current Population Survey microdata. Rates each occupation on whether AI could do a task alone or help a person do it faster. Employment changes are net, and the authors call AI one likely factor among several. The 780,000 figure is the fall in office and administrative support employment between 2023 and 2025.',
+  },
+  {
+    id: 'npr-fewer-rungs-2026',
+    short: 'NPR Nov 2026',
+    title: 'AI is making it hard for young people to find work, report says',
+    publisher: 'NPR, Morning Edition',
+    year: 2026,
+    kind: 'press',
+    url: 'https://www.npr.org/2026/11/23/nx-s1-6048624/ai-is-making-it-hard-for-young-people-to-find-work-report-says',
+    note: 'Interview with Matt Sigelman, president of the Burning Glass Institute, broadcast 23 November 2026. Carries the 1.5 million white-collar shortfall, the 1.4 million augmentation jobs gained against 820,000 automation jobs lost, and the 780,000 fall in office and administrative support, and describes the mechanism as hiring that is not happening rather than layoffs.',
+  },
 ] as const satisfies readonly Source[];
 
 export type SourceId = (typeof sources)[number]['id'];

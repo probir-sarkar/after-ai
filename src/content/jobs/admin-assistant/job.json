@@ -3,7 +3,7 @@
   "short": "Admin assistants",
   "verdict": "at-risk",
   "category": "cognitive",
-  "oneLiner": "Scheduling, drafting and coordinating: the tasks AI does most, in the office group accounting for 42% of the fall in young workers in AI-exposed occupations.",
+  "oneLiner": "Scheduling, drafting and coordinating: the tasks AI does most, in the office group that lost 780,000 jobs between 2023 and 2025.",
   "tests": {
     "body": 0,
     "accountability": 2,
@@ -16,15 +16,16 @@
   ],
   "threats": [
     "Scheduling, drafting and coordinating are the activities that appear most in records of real AI use",
-    "The entry rung is the part that closed: firms are not replacing assistants, they are not hiring them"
+    "The entry rung is the part that closed: firms are not replacing assistants, they are not hiring them",
+    "Office and administrative support did not just reshuffle: the payroll count of the jobs fell by 780,000 between 2023 and 2025"
   ],
   "metrics": [
     {
-      "label": "Change in workers under 30 in occupations whose AI exposure rose, per standard deviation of that rise, 2023–2026",
-      "display": "−8%",
-      "value": -8.0,
-      "unit": "percent",
-      "source": "dominski-labour-2026"
+      "label": "Fall in office and administrative support employment, 2023–2025",
+      "display": "−780,000",
+      "value": -780000.0,
+      "unit": "jobs",
+      "source": "bgi-fewer-rungs-2026"
     },
     {
       "label": "Share of that under-30 decline contributed by office and administrative support occupations",
@@ -76,6 +77,18 @@
     {
       "text": "The implied unemployment gap between least and most exposed occupations is about two points for workers aged 23–30, against at most one point for workers aged 45–54.",
       "source": "clevelandfed-jobfinding"
+    },
+    {
+      "text": "Office and administrative support employment fell by 780,000 between 2023 and 2025, while management, business and financial occupations grew by more than a million; the middle third of the pay distribution, roughly $45,000 to $68,000 a year, shrank about 1.2% a year in 2023–25 after growing about 1% a year in 2015–19.",
+      "source": "bgi-fewer-rungs-2026"
+    },
+    {
+      "text": "Among the third of occupations most exposed to AI, jobs where AI mainly helps the person doing them gained 1.4 million positions between 2023 and 2025, while jobs where AI can do much of the work lost 820,000; customer service representatives and software developers are almost equally exposed and moved in opposite directions.",
+      "source": "bgi-fewer-rungs-2026"
+    },
+    {
+      "text": "White-collar industries employed about 1.5 million fewer people than their pre-pandemic growth path implied, with layoffs near normal rates and hiring far below its former pace.",
+      "source": "npr-fewer-rungs-2026"
     }
   ],
   "series": [],
