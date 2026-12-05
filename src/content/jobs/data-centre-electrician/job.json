@@ -1,0 +1,83 @@
+{
+  "name": "Data centre electricians",
+  "short": "Data-centre electricians",
+  "verdict": "survives",
+  "category": "trades",
+  "oneLiner": "AI's largest measurable effect on hiring is a building that has to be wired.",
+  "tests": {
+    "body": 3,
+    "accountability": 3,
+    "relationship": 1,
+    "bundle": 2
+  },
+  "why": [
+    "Wiring a data hall is physical, one-off work at a scale no two sites share",
+    "A licensed person signs the installation off, and the signature is the product",
+    "Demand comes from capital spending, not from a model doing the task"
+  ],
+  "threats": [
+    "The premium is a project cycle: the work ends when the campus is energised",
+    "Prefabricated and modular builds move more of the wiring into factories",
+    "Demand is concentrated in a few regions and depends on spending that can cool"
+  ],
+  "metrics": [
+    {
+      "label": "Data-centre construction jobs above trend since 2022",
+      "display": "+319,000",
+      "value": 319000,
+      "unit": "jobs",
+      "source": "goldman-ai-tracker-dec26"
+    },
+    {
+      "label": "Electrician employment, projected 2025–35",
+      "display": "+9%",
+      "value": 9,
+      "unit": "percent",
+      "source": "bls-electricians"
+    },
+    {
+      "label": "Median annual pay, May 2025",
+      "display": "$63,190",
+      "value": 63190,
+      "unit": "usd",
+      "source": "bls-electricians"
+    },
+    {
+      "label": "Nonresidential specialty trade contractors, November",
+      "display": "+8,800",
+      "value": 8800,
+      "unit": "jobs",
+      "source": "bls-b1-nov26"
+    }
+  ],
+  "claims": [
+    {
+      "text": "The US Bureau of Labor Statistics counts 821,000 electricians in 2025 and projects employment to grow 9% by 2035, faster than the average occupation, with about 72,700 openings a year — most of them replacing workers who leave rather than new positions.",
+      "source": "bls-electricians"
+    },
+    {
+      "text": "Goldman Sachs' AI Adoption Tracker, published 2 December 2026, estimates construction employment exposed to data centres has run 319,000 above its normal trend since 2022, up from 212,000 when the bank published the same measure in June.",
+      "source": "goldman-ai-tracker-dec26"
+    },
+    {
+      "text": "In the AGC and NCCER survey of 1,830 construction firms, 28% did data-centre work in the previous 12 months, 58% of those reporting said data-centre projects increased competition for skilled workers, 49% reported wage pressure, and 81% of firms hiring electricians called the positions hard to fill.",
+      "source": "agc-workforce-2026"
+    },
+    {
+      "text": "In November 2026 nonresidential specialty trade contractors added 8,800 jobs while residential specialty contractors lost 3,400, and construction overall added 8,000 in a month when total nonfarm payrolls fell 6,000.",
+      "source": "bls-b1-nov26"
+    },
+    {
+      "text": "Associated Builders and Contractors estimates the construction industry needs to attract 349,000 net new workers in 2026 to keep pace with demand, and in Abilene, Texas, contractors report electricians leaving local firms for data-centre projects at up to triple the pay.",
+      "source": "cnbc-data-centre-labour"
+    },
+    {
+      "text": "Across more than 50 million job postings, Randstad found electrician vacancies up 18%, HVAC engineer vacancies up 67% and construction roles up 30% since late 2022.",
+      "source": "randstad-trades-2026"
+    }
+  ],
+  "series": [],
+  "horizon": "2022–2035",
+  "wage": "$63,190",
+  "order": 5.5
+}

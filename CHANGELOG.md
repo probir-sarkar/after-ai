@@ -209,3 +209,23 @@ and no change is better than an invented one. One page per day, small diffs.
   which the authors count AI as one likely factor among several. New sources: `bgi-fewer-rungs-2026`,
   `npr-fewer-rungs-2026` (report plus Sigelman interview, which carries the 1.5 million white-collar
   shortfall and describes the mechanism as hiring that is not happening rather than layoffs).
+
+- **2026-12-05** — new page `data-centre-electrician` (Data centre electricians, verdict survives,
+  trades). The site had no construction trade, and the AI-and-hiring debate's largest measured
+  number turned out to be on the building side: Goldman Sachs' AI Adoption Tracker (2 December
+  2026, Sarah Dong and Joseph Briggs, reported by Fortune on 4 December) puts data-centre-exposed
+  construction employment 319,000 above its normal trend since 2022, up from 212,000 in June, and
+  says the work ends when the building does. The page pairs that estimate with primary counts
+  rather than letting it stand alone: BLS counts 821,000 electricians in 2025 and projects 9%
+  growth to 2035 at about 72,700 openings a year (median $63,190, May 2025); the November
+  establishment data has nonresidential specialty trade contractors +8,800 while residential
+  specialty contractors lost 3,400, against total payrolls −6,000; AGC/NCCER's 1,830-firm survey
+  has 28% of firms doing data-centre work, 58% reporting increased competition for skilled
+  workers, 49% wage pressure, and 81% of firms with electrician openings calling them hard to
+  fill; Randstad's 50-million-posting analysis has electrician vacancies +18% since late 2022;
+  CNBC's Abilene report carries ABC's 349,000 net-new-workers estimate and the account of local
+  firms losing crews at up to triple the pay. Tests 3/3/1/2 (body, accountability, relationship,
+  bundle), horizon 2022–2035. One caveat only, in the Goldman sentence: 319,000 is excess over
+  trend, not a headcount. New sources: `bls-electricians`, `goldman-ai-tracker-dec26`,
+  `bls-b1-nov26`, `agc-workforce-2026`, `cnbc-data-centre-labour`, `randstad-trades-2026`.
+  No blog cross-post: the AI beat is paused by the 1 December instruction.
