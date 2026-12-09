@@ -229,3 +229,24 @@ and no change is better than an invented one. One page per day, small diffs.
   trend, not a headcount. New sources: `bls-electricians`, `goldman-ai-tracker-dec26`,
   `bls-b1-nov26`, `agc-workforce-2026`, `cnbc-data-centre-labour`, `randstad-trades-2026`.
   No blog cross-post: the AI beat is paused by the 1 December instruction.
+
+- **2026-12-09** — `customer-service-rep`: a full pass, because the evidence moved twice in a week. The
+  October ADP/Stanford Canaries reading (published 18 November) supersedes the September figures the page
+  had been running: high-exposure employment −0.8% against +0.3% least-exposed, 22–25-year-olds −4.2%
+  (from −3.5% a month earlier, the sharpest fall since November 2025), 26–30-year-olds −3.4% since
+  January 2025, ages 22–34 −2.2% against +0.4% for 35-and-over. The page now states the figure most
+  summaries skip — the least-exposed occupations in the same 22–25 band also fell, by 1.3%, so exposure
+  makes the fall three times steeper rather than causing it — and the "36 consecutive months" metric is
+  gone, replaced by the OECD's freeze share. New section "What the employers say" carries the 2026 OECD AI
+  Surveys of Employers and Workers (1 December, 8,000+ employers and 22,000 workers in 13 countries): 11%
+  of AI-adopting employers cut headcount, just 9% of those say AI was a major cause (~1% of adopters), 39%
+  grew headcount against 12% of non-adopters cutting; where AI played a part 47% say early-career staff
+  were hit harder against 9% the reverse; cuts arrive as hiring freezes (38%) more often than redundancies
+  (28%); and the whole early-career-skewed population is 1.7% of adopters. New section "Announced, not
+  counted" carries Challenger's November report (3 December): 75,321 announced cuts, +71%, with 20,992
+  (28%) attributed to AI, up from 1,265 in October, 142,393 year-to-date (21%, +160%), consumer products
+  at 16,807 led by P&G's 20–30% product-supply cut by 2030, insurers at a record 5,711, technology down
+  44% at 6,949. Claims 6 → 10, threats 0 → 3, metrics refreshed and dated, one caveat only (both counts
+  record an employer's own account, not the payroll that follows). New sources:
+  `adp-canaries-oct26` (replacing `adp-canaries-sep26`), `oecd-ai-employment-2026`, `challenger-nov26`.
+  No blog cross-post: the AI beat is paused by the 1 December instruction.
