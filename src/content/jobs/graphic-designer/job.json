@@ -19,7 +19,8 @@
     "US employment is projected to shrink 2% to 2035, and every projected opening is a replacement, not growth",
     "UK entry-level postings for graphic designers fell 28% in the year to April 2026",
     "Freelance image-creation posts fell 17% within eight months of image generators",
-    "The production half of the role splits off cleanly, which is what makes it automatable"
+    "The production half of the role splits off cleanly, which is what makes it automatable",
+    "Dutch benefit claims from graphic and multimedia designers rose by half between June 2022 and February 2024, earlier than the wider group of most-exposed occupations"
   ],
   "metrics": [
     {
@@ -49,6 +50,13 @@
       "value": -17,
       "unit": "percent",
       "source": "ms-freelance-image"
+    },
+    {
+      "label": "Dutch designer benefit claims, Jun 2022 → Feb 2024",
+      "display": "+50%",
+      "value": 50,
+      "unit": "percent",
+      "source": "uwv-ai-beroepen-2026"
     }
   ],
   "claims": [
@@ -75,6 +83,18 @@
     {
       "text": "Canva's November 2026 restructure affects 1,271 roles, 22% of its workforce, through cuts, role changes and relocations; the chief executive's note attributes it to slowing growth, collapsed layers and co-location, and does not name AI.",
       "source": "canva-note"
+    },
+    {
+      "text": "UWV's review of the 40% of occupations most exposed to AI by the ILO index finds the effect already visible in graphic and multimedia design: benefit claims rose by half between the June 2022 low and February 2024, earlier than for the exposed group as a whole, and the designers' index stood at 130 in July 2026 against a 2023 baseline of 100, close to the exposed group's 133 and far above the least-exposed group's 101.",
+      "source": "uwv-ai-beroepen-2026"
+    },
+    {
+      "text": "UWV relays the Dutch designers' association BNO: many executive tasks in graphic content are easy to automate, clients press designers to deliver more cheaply and increasingly hand back AI output for post-editing at a reduced rate, and the work that remains shifts from execution to strategic thinking at the front of the brief — with some designers leaving the occupation rather than accepting the new terms.",
+      "source": "uwv-ai-beroepen-2026"
+    },
+    {
+      "text": "RTL Z's report of the UWV release puts the two moves side by side for designers — fewer vacancies and more people claiming benefits — while UWV stresses that the study covers a selection of occupations and is not representative of the Dutch labour market as a whole.",
+      "source": "rtl-uwv-ai-2026"
     }
   ],
   "series": [],

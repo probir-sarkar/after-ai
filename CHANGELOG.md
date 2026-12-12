@@ -250,3 +250,18 @@ and no change is better than an invented one. One page per day, small diffs.
   record an employer's own account, not the payroll that follows). New sources:
   `adp-canaries-oct26` (replacing `adp-canaries-sep26`), `oecd-ai-employment-2026`, `challenger-nov26`.
   No blog cross-post: the AI beat is paused by the 1 December instruction.
+
+- **2026-12-12** — `graphic-designer`: the page's labour-market evidence now includes observed Dutch benefit counts,
+  not only projections and postings. UWV's review of the 40% of occupations with the highest ILO AI-exposure index
+  (9 December 2026) puts graphic and multimedia design in the small group where an AI effect is already visible:
+  benefit claims rose by half between the June 2022 low and February 2024, earlier than the exposed group as a whole,
+  and the designers' index reached 130 by July 2026 against a 2023 baseline of 100 — level with the most-exposed
+  group's 133 and far above the least-exposed group's 101. New section "The benefit rolls turn in the Netherlands"
+  also carries what UWV relays from the designers' association BNO (executive tasks easy to automate, clients pressing
+  for cheaper delivery and handing back AI output for post-editing at reduced rates, work shifting to concept and
+  strategy, some designers leaving the occupation and school-leavers finding the first job harder) and its honest
+  limit — a claim records an occupation, not a reason, and about 40% of Dutch designers are self-employed, so the
+  count misses the freelance half. Metrics 4 → 5, claims 6 → 9, threats 4 → 5, one caveat paragraph for this section.
+  New sources: `uwv-ai-beroepen-2026` (the report), `rtl-uwv-ai-2026` (RTL Z's independent report of the release,
+  which puts the designer vacancy fall and benefit rise side by side). No blog cross-post: the AI beat is paused by
+  the 1 December instruction.
