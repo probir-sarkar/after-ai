@@ -265,3 +265,26 @@ and no change is better than an invented one. One page per day, small diffs.
   New sources: `uwv-ai-beroepen-2026` (the report), `rtl-uwv-ai-2026` (RTL Z's independent report of the release,
   which puts the designer vacancy fall and benefit rise side by side). No blog cross-post: the AI beat is paused by
   the 1 December instruction.
+
+- **2026-12-16** — `radiologist`: the page had a drafting-trial metric and no evidence about the number that
+  decides a rota, so it now carries the first randomized read on how many people it takes to read one case.
+  A trial presented at RSNA 2026 (29 November–3 December; reported 1 December) enrolled 3,792 women at a one-stop
+  symptomatic breast clinic in England and put mammograms into standard double reading (n = 1,924) or a pathway
+  where the reader saw Lunit INSIGHT MMG's abnormality score and heatmap (n = 1,868): single AI-assisted reading
+  reached 94% sensitivity and 92% specificity against 95% and 93% for two readers, inside a 10-point non-inferiority
+  margin, with cancer detection (9.6% vs 9.1%) and biopsy rates (18.4% vs 16.9%) statistically indistinguishable.
+  The interesting comparison is the one the trial ran — the AI-assisted first reader's report against the final
+  double-read report — so the second read, a full radiologist-pass per mammogram, is what the algorithm replaced.
+  Paired with the shortage it is a staffing number: Medicus Healthcare Solutions' 2026 report projects a 2,450 FTE
+  shortfall in 2027 widening to 4,130 by 2032 against ~41,500 practising (12 per 100,000), 188 days median to fill a
+  post, 47.3% of searches unfilled, >1,000 ACR postings in November, imaging demand +16.9–26.9% by 2055, 45.2%
+  burnout, attrition 1.9% → 3.0%, and 54% of counties with no locally documented radiologist; RadBoard's 78-day
+  crawl of 20,775 postings (47% reposts, 7,469 active in late May, 19.7% open 60+ days) shows the shortage is local;
+  ACR/RBMA 2026 has private practice 47% → 35% and hospital ownership 42% from 33%. The counterweight is the
+  Radiology: Imaging Cancer network meta-analysis (27 November, 38 studies, 4.2m examinations): AI as independent
+  reader level with double human reading, reader assistance highest sensitivity at 86.8%, stand-alone worst
+  specificity at 93.0% and not supported where capacity exists. Metrics 1 → 5, claims 2 → 11, threats 2 → 3, horizon
+  2024–2035, one caveat only (single centre, single vendor, conference presentation, 10-point margin). New sources:
+  `mdspire-rsna-symptomatic-mammo`, `nct-leeds-mammo`, `rsna-mammo-nma-2026`, `medicus-radiologist-shortage`,
+  `acr-rbma-workforce-2026`, `radboard-openings-2026`. No blog cross-post: the AI beat is paused by the 1 December
+  instruction.

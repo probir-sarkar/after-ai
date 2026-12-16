@@ -3,7 +3,7 @@
   "short": "Radiologists",
   "verdict": "survives",
   "category": "judgement",
-  "oneLiner": "The profession everyone predicted would vanish first, which instead got better at its hard half.",
+  "oneLiner": "The job everyone predicted would vanish first, now asked to read the same cases with one reader instead of two.",
   "tests": {
     "body": 0,
     "accountability": 3,
@@ -12,16 +12,45 @@
   },
   "why": [
     "The job is a bundle: drafting reports was never the valuable part",
-    "Diagnostic accountability sits with a named clinician",
+    "Diagnostic accountability sits with a named clinician, and the software is regulated as an assist",
     "AI output needs verification, and verification is expert work"
   ],
   "threats": [
-    "The drafting rung of the training ladder is disappearing",
-    "Radiology took 20 years of warnings and did not shrink — that is evidence, not comfort"
+    "In a symptomatic clinic, one AI-assisted reader matched two — the second read is the part being removed",
+    "The drafting rung of the training ladder is disappearing along with the second read",
+    "The shortage is local, so pay and leverage vary sharply by region"
   ],
   "metrics": [
     {
-      "label": "Reading time cut for juniors",
+      "label": "Radiologist shortfall, projected for 2032",
+      "display": "4,130 FTE",
+      "value": 4130,
+      "unit": "jobs",
+      "source": "medicus-radiologist-shortage"
+    },
+    {
+      "label": "Median time to fill a radiology post",
+      "display": "188 days",
+      "value": 188,
+      "unit": "day",
+      "source": "medicus-radiologist-shortage"
+    },
+    {
+      "label": "Practising radiologists per 100,000 people",
+      "display": "12",
+      "value": 12,
+      "unit": "count",
+      "source": "medicus-radiologist-shortage"
+    },
+    {
+      "label": "Sensitivity, AI-assisted single reading",
+      "display": "94%",
+      "value": 94,
+      "unit": "percent",
+      "source": "mdspire-rsna-symptomatic-mammo"
+    },
+    {
+      "label": "Reading time cut for juniors by AI drafts",
       "display": "−18.5%",
       "value": 18.5,
       "unit": "percent",
@@ -30,14 +59,51 @@
   ],
   "claims": [
     {
-      "text": "In a clinical trial, AI-generated report drafts cut junior radiologists' reading time by 18.5% and improved report quality, shifting work from drafting to reviewing, validating and correcting.",
-      "source": "mckinsey-workforce"
+      "text": "In a trial of 3,792 women at a one-stop symptomatic breast clinic in England, mammograms read by a single radiologist with an AI abnormality score and heatmap from Lunit INSIGHT MMG reached 94% sensitivity and 92% specificity, against 95% and 93% for standard double reading — inside a prespecified non-inferiority margin of 10 percentage points.",
+      "source": "mdspire-rsna-symptomatic-mammo"
+    },
+    {
+      "text": "Cancer detection in that trial was 9.6% on the AI-assisted pathway against 9.1% with standard reading, and biopsy rates were 18.4% against 16.9%; neither difference was statistically significant, and no demographic or clinical variable was associated with sensitivity or specificity.",
+      "source": "mdspire-rsna-symptomatic-mammo"
+    },
+    {
+      "text": "The trial's registration describes a single-centre prospective parallel cohort in which mammograms are randomised to two human readers blind to the AI report, or to two readers with the AI report available, with non-inferiority of AI-assisted single reading against double human reading as the design requirement.",
+      "source": "nct-leeds-mammo"
+    },
+    {
+      "text": "A network meta-analysis of 38 studies covering more than 4.2 million examinations found AI as an independent reader roughly level with double human reading (78.9% sensitivity against 77.7%, specificity 95.8% against 96.2%), AI reader assistance highest on sensitivity at 86.8%, and stand-alone AI lowest on specificity at 93.0% with the most false-positive recalls.",
+      "source": "rsna-mammo-nma-2026"
+    },
+    {
+      "text": "Medicus Healthcare Solutions projects a US shortfall of 2,450 full-time-equivalent radiologists in 2027 widening to 4,130 by 2032, against about 41,500 practising diagnostic and interventional radiologists — roughly 12 per 100,000 people.",
+      "source": "medicus-radiologist-shortage"
+    },
+    {
+      "text": "The same recruitment data put the median time to fill a radiology post at 188 days, with 47.3% of radiology searches still open and more than 1,000 postings on the ACR job board in November 2026.",
+      "source": "medicus-radiologist-shortage"
+    },
+    {
+      "text": "Imaging utilisation is projected to run 16.9% to 26.9% above its 2023 level by 2055, 45.2% of radiologists report at least one symptom of burnout, annual attrition has risen from 1.9% before the pandemic to 3.0% after it, and 54% of US counties have no locally documented radiologist.",
+      "source": "medicus-radiologist-shortage"
+    },
+    {
+      "text": "A 78-day crawl of 20,775 radiology postings found about 47% of active openings were reposts of the same role, 7,469 jobs were active in late May, 19.7% had been open 60 days or more, and the share of long-open jobs was roughly 40% higher in states with fewer than 2 million residents than in states above 6 million.",
+      "source": "radboard-openings-2026"
+    },
+    {
+      "text": "In the 2026 ACR/RBMA workforce survey, private practice fell from 47% of respondents in 2024 to 35% in 2026, and hospital or health-system ownership became the most common arrangement at 42%, up from 33%.",
+      "source": "acr-rbma-workforce-2026"
     },
     {
       "text": "PwC classifies radiologists as professionalised by AI: routine tasks automated away, human expertise emphasised, and professionalised roles growing twice as fast as democratised ones.",
       "source": "pwc-barometer"
+    },
+    {
+      "text": "In a clinical trial, AI-generated report drafts cut junior radiologists' reading time by 18.5% and improved report quality, shifting work from drafting to reviewing, validating and correcting.",
+      "source": "mckinsey-workforce"
     }
   ],
   "series": [],
+  "horizon": "2024–2035",
   "order": 7
 }
